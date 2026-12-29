@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#efeee8">
 <meta name="description" content="HIRAETH — Bespoke Objects & Sensory Experiences. The Afterlife of Your Objects. An artistic project by Inyoung Kim.">
 <title>HIRAETH — The Afterlife of Your Objects</title>
-<link rel="stylesheet" href="site.css?v=20261230-nav2">
-<script src="site.js?v=20261230-nav2" defer></script>
+<link rel="stylesheet" href="site.css?v=20261230-nav3">
+<script src="site.js?v=20261230-nav3" defer></script>
 <style>
 @media (max-width:999px) { .desktop-nav { display:none !important; } }
 @media (min-width:1000px) { .site-header .menu-toggle, #navigation { display:none !important; } }
@@ -25,21 +25,23 @@
       <button class="desktop-disclosure" type="button" aria-expanded="false" aria-controls="desktop-services" aria-label="Bespoke Services"><span aria-hidden="true">⌄</span></button>
       <div id="desktop-services" class="desktop-services" hidden>
         <div class="desktop-service-links">
+          <p class="desktop-menu-heading" data-i="menuServices">Services</p>
           <a href="#bespoke/form">Form</a>
           <a href="#bespoke/fragment">Fragment</a>
           <a href="#bespoke/sound">Sound</a>
           <a href="#bespoke/scent">Scent</a>
           <a href="#bespoke/image">Image</a>
+          <a href="#bespoke" data-i="exploreAll">Explore all services</a>
         </div>
-        <div class="desktop-service-intro">
-          <p class="desktop-service-title" data-i="descriptor">Bespoke Objects &amp; Sensory Experiences</p>
-          <p data-i="aboutTwo">We offer another way to keep the things that matter, beyond their original form.</p>
-          <a class="underlink" href="#bespoke" data-i="discover">Discover Bespoke</a>
+        <div class="desktop-service-links">
+          <p class="desktop-menu-heading" data-i="commissions">Private Commissions</p>
+          <a href="#commission-request" data-i="menuBegin">Begin a commission</a>
+          <a href="#commission-001" data-i="commissionNo">Commission No. 001</a>
         </div>
       </div>
     </div>
     <a href="#commissions" data-i="commissions">Private Commissions</a>
-    <a href="guide.html" data-i="preservation">Preservation Bag</a>
+    <a href="#preservation" data-i="preservation">Preservation Bag</a>
     <a href="#about" data-i="about">About HIRAETH</a>
   </nav>
   <div class="language" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="ko" aria-pressed="false">KR</button></div>
@@ -49,7 +51,7 @@
     <a href="#home" data-i="home">Home</a>
     <a href="#bespoke" data-i="bespoke">Bespoke Services</a>
     <a href="#commissions" data-i="commissions">Private Commissions</a>
-    <a href="guide.html" data-i="preservation">Preservation Bag</a>
+    <a href="#preservation" data-i="preservation">Preservation Bag</a>
     <a href="#about" data-i="about">About HIRAETH</a>
   </div>
 </nav>
@@ -115,17 +117,22 @@
     <div class="editorial-intro">
       <h1 id="about-title" data-i="aboutHeading">The Afterlife<br>of Your Objects.</h1>
       <div class="about-copy">
+        <p class="about-descriptor" data-i="descriptor">Bespoke Objects &amp; Sensory Experiences</p>
         <p data-i="aboutOne">HIRAETH is a bespoke service that transforms meaningful objects into personal collections through form, fragments, sound, scent, and image.</p>
         <p data-i="aboutTwo">We offer another way to keep the things that matter, beyond their original form.</p>
         <p class="about-slogan" data-i="slogan">Keep it, differently.</p>
       </div>
     </div>
-    <div class="detail-end"><a href="guide.html" class="underlink" data-i="preservation">Preservation Bag</a></div>
+    <div class="detail-end"><a href="#preservation" class="underlink" data-i="preservation">Preservation Bag</a></div>
+  </section>
+  <section id="preservation" class="page preservation-page" aria-label="Preservation Bag" hidden>
+    <div id="preservation-content" class="wrap" aria-live="polite"><p class="guide-loading" data-i="guideLoading">Loading the preservation guide…</p></div>
   </section>
 </main>
 <footer class="site-footer">
- <div class="footer-links"><a href="#about" data-i="about">About HIRAETH</a><a href="guide.html" data-i="preservation">Preservation Bag</a><a href="#commission-request" data-i="bespoke">Bespoke Services</a></div>
+ <div class="footer-links"><a href="#about" data-i="about">About HIRAETH</a><a href="#preservation" data-i="preservation">Preservation Bag</a><a href="#commission-request" data-i="bespoke">Bespoke Services</a></div>
  <span data-i="artProject">An artistic project by Inyoung Kim · 2026</span>
 </footer>
 </body>
 </html>
+
