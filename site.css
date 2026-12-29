@@ -29,3 +29,29 @@ html[lang=ko] .editorial-intro h1{letter-spacing:-.06em;font-size:clamp(38px,6.1
   .form-row>label, .form-row legend { font-size: 19px; }
   .action-button, .form-error { font-size: 15px; }
 }
+
+/* HIRAETH navigation: a restrained horizontal menu on desktop. */
+.desktop-nav { display:none; }
+.nav-inner a { font-size:clamp(22px,4.5vw,28px); letter-spacing:-.025em; padding:13px 0; }
+@media (min-width: 1000px) {
+  .site-header { grid-template-columns:minmax(100px,1fr) auto minmax(80px,1fr); gap:20px; padding-inline:clamp(25px,3.6vw,65px); border-bottom:1px solid transparent; }
+  .site-header .menu-toggle { display:none; }
+  .site-header .header-brand { justify-self:start; grid-column:1; grid-row:1; }
+  .site-header .language { grid-column:3; grid-row:1; }
+  .desktop-nav { display:flex; align-items:stretch; grid-column:2; grid-row:1; height:82px; gap:clamp(14px,2.1vw,34px); font-size:14px; line-height:1.4; white-space:nowrap; }
+  .desktop-nav>a,.desktop-bespoke-link { display:flex; align-items:center; position:relative; }
+  .desktop-nav>a::after,.desktop-bespoke-link::after { content:""; position:absolute; left:0; right:0; bottom:19px; height:1px; background:currentColor; opacity:0; }
+  .desktop-nav>a:hover::after,.desktop-nav>a[aria-current="page"]::after,.desktop-bespoke-link:hover::after,.desktop-bespoke-link[aria-current="page"]::after,.desktop-bespoke:has(.desktop-disclosure[aria-expanded="true"]) .desktop-bespoke-link::after { opacity:1; }
+  .desktop-bespoke { display:flex; align-items:stretch; gap:4px; }
+  .desktop-disclosure { align-self:center; font-size:15px; line-height:1; padding:8px 3px; }
+  .desktop-disclosure[aria-expanded=true] span { display:inline-block; transform:rotate(180deg); }
+  .desktop-services { position:absolute; top:81px; left:50%; transform:translateX(-50%); width:min(790px,calc(100vw - 100px)); display:grid; grid-template-columns: minmax(130px,.65fr) minmax(0,1.35fr); gap:clamp(35px,5vw,76px); padding:32px 42px 36px; background:var(--paper); border:1px solid var(--line); box-shadow:0 14px 28px #2222200c; white-space:normal; }
+  .desktop-service-links { display:grid; align-content:start; }
+  .desktop-service-links a { font-size:16px; padding:8px 0; border-bottom:1px solid var(--line); }
+  .desktop-service-links a:hover { color:var(--red); }
+  .desktop-service-intro { align-self:center; padding-block:3px; }
+  .desktop-service-title { font-size:24px; line-height:1.25; letter-spacing:-.035em; margin:0 0 12px; }
+  .desktop-service-intro p:not(.desktop-service-title) { font-size:15px; line-height:1.65; color:var(--muted); margin:0 0 18px; }
+  .desktop-service-intro .underlink { font-size:12px; }
+  #navigation { display:none!important; }
+}
