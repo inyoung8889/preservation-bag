@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#efeee8">
 <meta name="description" content="HIRAETH — Bespoke Objects & Sensory Experiences. The Afterlife of Your Objects. An artistic project by Inyoung Kim.">
 <title>HIRAETH — The Afterlife of Your Objects</title>
-<link rel="stylesheet" href="site.css?v=20261230-nav3">
-<script src="site.js?v=20261230-nav3" defer></script>
+<link rel="stylesheet" href="site.css?v=20261230-nav4">
+<script src="site.js?v=20261230-nav4" defer></script>
 <style>
 @media (max-width:999px) { .desktop-nav { display:none !important; } }
 @media (min-width:1000px) { .site-header .menu-toggle, #navigation { display:none !important; } }
@@ -20,27 +20,8 @@
   <a class="header-brand brand-text" href="#home" aria-label="HIRAETH home">HIRAETH</a>
   <nav class="desktop-nav" aria-label="Main navigation">
     <a href="#home" data-i="home">Home</a>
-    <div class="desktop-bespoke">
-      <a class="desktop-bespoke-link" href="#bespoke" data-i="bespoke">Bespoke Services</a>
-      <button class="desktop-disclosure" type="button" aria-expanded="false" aria-controls="desktop-services" aria-label="Bespoke Services"><span aria-hidden="true">⌄</span></button>
-      <div id="desktop-services" class="desktop-services" hidden>
-        <div class="desktop-service-links">
-          <p class="desktop-menu-heading" data-i="menuServices">Services</p>
-          <a href="#bespoke/form">Form</a>
-          <a href="#bespoke/fragment">Fragment</a>
-          <a href="#bespoke/sound">Sound</a>
-          <a href="#bespoke/scent">Scent</a>
-          <a href="#bespoke/image">Image</a>
-          <a href="#bespoke" data-i="exploreAll">Explore all services</a>
-        </div>
-        <div class="desktop-service-links">
-          <p class="desktop-menu-heading" data-i="commissions">Private Commissions</p>
-          <a href="#commission-request" data-i="menuBegin">Begin a commission</a>
-          <a href="#commission-001" data-i="commissionNo">Commission No. 001</a>
-        </div>
-      </div>
-    </div>
-    <a href="#commissions" data-i="commissions">Private Commissions</a>
+    <a href="#bespoke" data-i="bespoke">Bespoke Services</a>
+    <a href="#commissions" data-i="commissions">Collections</a>
     <a href="#preservation" data-i="preservation">Preservation Bag</a>
     <a href="#about" data-i="about">About HIRAETH</a>
   </nav>
@@ -50,7 +31,7 @@
   <div class="nav-inner">
     <a href="#home" data-i="home">Home</a>
     <a href="#bespoke" data-i="bespoke">Bespoke Services</a>
-    <a href="#commissions" data-i="commissions">Private Commissions</a>
+    <a href="#commissions" data-i="commissions">Collections</a>
     <a href="#preservation" data-i="preservation">Preservation Bag</a>
     <a href="#about" data-i="about">About HIRAETH</a>
   </div>
@@ -73,28 +54,9 @@
       <p data-i="bespokeIntro">Your objects, reimagined in another form. Choose an individual experience or bring together several ways of keeping what matters.</p>
     </div>
     <div class="service-list" id="service-list"></div>
-    <div class="detail-end"><a href="#commission-request" class="underlink" data-i="begin">Begin a private commission</a></div>
-  </section>
-  <section id="commissions" class="page detail" aria-labelledby="commissions-title" hidden>
-    <div class="editorial-intro">
-      <h1 id="commissions-title" data-i="commissionsHeading">Private<br>Commissions.</h1>
-      <p data-i="commissionsIntro">Individual objects, each with a history of its own.</p>
-    </div>
-    <a class="archive-link" href="#commission-001"><span><span class="smallcaps" data-i="archive">Commission archive</span><strong data-i="commissionNo">Commission No. 001</strong></span><span aria-hidden="true">↗</span></a>
-    <p class="subtle" data-i="archiveNote">Works and recordings will appear here as the first commission develops.</p>
-  </section>
-  <section id="commission-001" class="page detail" aria-labelledby="c001-title" hidden>
-    <a href="#commissions" class="back" data-i="backCommissions">← Private Commissions</a>
-    <div class="editorial-intro">
-      <h1 id="c001-title" data-i="commissionNo">Commission No. 001</h1>
-      <p data-i="c001Intro">Still — a sculptural installation. Its material fragments and the sound of its disassembly are the source of a personal collection in development.</p>
-    </div>
-    <div class="archive-grid" id="archive-grid"></div>
-    <p class="subtle" data-i="mediaNote">Photographs and the original recording are not yet available. No substitute material has been used.</p>
-  </section>
-  <section id="commission-request" class="page detail" aria-labelledby="request-title" hidden>
-    <div class="editorial-intro">
-      <h1 id="request-title" data-i="requestHeading">Your private<br>commission.</h1>
+  <section id="commission-request" class="commission-section" aria-labelledby="request-title">
+    <div class="editorial-intro commission-intro">
+      <h2 id="request-title" data-i="requestHeading">Your private<br>commission.</h2>
       <p data-i="requestIntro">Imagine another life for an object that matters to you. This is a guided experience, not an order or a request for payment.</p>
     </div>
     <form class="commission-form" id="commission-form">
@@ -113,6 +75,36 @@
       <button type="button" id="edit-request" class="underlink" data-i="editSelection">Edit your selection</button>
     </div>
   </section>
+  </section>
+  <section id="commissions" class="page detail" aria-labelledby="commissions-title" hidden>
+    <div class="editorial-intro">
+      <h1 id="commissions-title" data-i="commissionsHeading">Collections.</h1>
+      <p data-i="commissionsIntro">Individual objects, each with a history of its own.</p>
+    </div>
+    <div class="collection-list">
+      <a class="collection-entry" href="#commission-001"><div><span class="smallcaps" data-i="commissionNo">Commission No. 001</span><h2>A Former Structure</h2></div><span class="collection-medium">FRAGMENT / SOUND</span><span class="collection-arrow" aria-hidden="true">↗</span></a>
+      <a class="collection-entry" href="#commission-002"><div><span class="smallcaps" data-i="commissionNo2">Commission No. 002</span><h2>Everyday Objects</h2></div><span class="collection-medium">FORM</span><span class="collection-arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <p class="subtle collection-note" data-i="archiveNote">Concept collections developed as part of the HIRAETH art project. Original photographs and recordings will be added when available.</p>
+  </section>
+  <section id="commission-001" class="page detail" aria-labelledby="c001-title" hidden>
+    <a href="#commissions" class="back" data-i="backCommissions">← Collections</a>
+    <div class="editorial-intro collection-intro">
+      <div><p class="smallcaps collection-reference" data-i="commissionNo">Commission No. 001</p><h1 id="c001-title">A Former Structure.</h1></div>
+      <p data-i="c001Intro">A structure whose original form has been lost. Selected fragments and sounds of its disassembly are the basis of this collection.</p>
+    </div>
+    <div class="archive-grid" id="archive-grid"></div>
+    <p class="subtle" data-i="mediaNote">Original photographs and recordings will be added when available.</p>
+  </section>
+  <section id="commission-002" class="page detail" aria-labelledby="c002-title" hidden>
+    <a href="#commissions" class="back" data-i="backCommissions">← Collections</a>
+    <div class="editorial-intro collection-intro">
+      <div><p class="smallcaps collection-reference" data-i="commissionNo2">Commission No. 002</p><h1 id="c002-title">Everyday Objects.</h1></div>
+      <p data-i="c002Intro">Familiar objects, translated into casts that retain their contours and surface traces without reproducing the objects in their entirety.</p>
+    </div>
+    <div class="archive-grid" id="archive-grid-002"></div>
+    <p class="subtle" data-i="mediaNote2">Original photographs will be added when available.</p>
+  </section>
   <section id="about" class="page detail about-page" aria-labelledby="about-title" hidden>
     <div class="editorial-intro">
       <h1 id="about-title" data-i="aboutHeading">The Afterlife<br>of Your Objects.</h1>
@@ -130,9 +122,10 @@
   </section>
 </main>
 <footer class="site-footer">
- <div class="footer-links"><a href="#about" data-i="about">About HIRAETH</a><a href="#preservation" data-i="preservation">Preservation Bag</a><a href="#commission-request" data-i="bespoke">Bespoke Services</a></div>
+ <div class="footer-links"><a href="#about" data-i="about">About HIRAETH</a><a href="#preservation" data-i="preservation">Preservation Bag</a><a href="#bespoke" data-i="bespoke">Bespoke Services</a></div>
  <span data-i="artProject">An artistic project by Inyoung Kim · 2026</span>
 </footer>
 </body>
 </html>
+
 

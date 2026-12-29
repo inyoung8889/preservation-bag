@@ -82,3 +82,21 @@ html[lang=ko] .editorial-intro h1{letter-spacing:-.06em;font-size:clamp(38px,6.1
 #preservation .guide-foot a{white-space:nowrap;text-decoration:underline;text-underline-offset:4px;}
 @media(max-width:680px){#preservation .guide-foot{flex-direction:column;gap:12px;}}
 
+
+/* Unified services and editorial collections. */
+.commission-section{margin-top:clamp(65px,10vw,140px);padding-top:clamp(40px,6vw,80px);border-top:1px solid var(--line);scroll-margin-top:32px;}
+.commission-intro h2{font-weight:400;font-size:clamp(38px,5.8vw,83px);line-height:1.04;letter-spacing:-.06em;margin:0;}
+.commission-intro{padding-bottom:clamp(35px,6vw,74px);}
+.collection-list{border-top:1px solid var(--line);}
+.collection-entry{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(130px,.55fr) auto;gap:24px;align-items:center;border-bottom:1px solid var(--line);padding:29px 0;}
+.collection-entry .smallcaps,.collection-reference{color:var(--muted);letter-spacing:.1em;}
+.collection-entry h2{font-size:clamp(26px,3.7vw,48px);letter-spacing:-.045em;line-height:1.1;font-weight:400;margin:6px 0 0;}
+.collection-medium{font-size:13px;letter-spacing:.12em;color:var(--muted);}
+.collection-arrow{font-size:23px;}
+.collection-entry:hover h2{color:var(--red);}
+.collection-note{margin-top:25px;}
+.collection-intro .collection-reference{font-size:14px;margin:0 0 14px;}
+#commission-001 .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1000px;}
+#commission-002 .archive-grid{grid-template-columns:minmax(0,500px);}
+@media(max-width:680px){.collection-entry{grid-template-columns:minmax(0,1fr) auto;gap:7px 15px;padding:22px 0;}.collection-medium{grid-column:1;grid-row:2;}.collection-arrow{grid-column:2;grid-row:1/3;}#commission-001 .archive-grid{grid-template-columns:1fr;}.commission-intro h2{font-size:clamp(35px,10vw,58px);}}
+
