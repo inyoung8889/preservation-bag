@@ -140,7 +140,7 @@ html[lang=ko] #bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
   html[lang=en] #preservation .hero .eyebrow { font-size:min(11px,2.55vw); letter-spacing:.065em; white-space:nowrap; }
 }
 #about .about-copy .about-slogan { font-size:var(--tagline-size); font-style:italic; }
-#bespoke .service-row .coming-soon { color:#9E9D96; font-style:italic; }
+#bespoke .service-row .coming-soon { color:var(--muted); font-style:italic; }
 #info-scent p, #info-image p { color:#9E9D96; }
 @media(min-width:1000px) {
   #home .hero-message, #home .hero-cta { translate:0 10px; }
@@ -173,7 +173,14 @@ main .detail .subtle, main .detail .form-note, #preservation .period small,
 #preservation .fine, #preservation .guide-foot { font-size:var(--note-size); line-height:1.6; }
 main .detail .smallcaps, main .detail .collection-medium, main .detail .editorial-intro .collection-reference,
 #preservation .num, #preservation .hero .eyebrow { font-size:var(--label-size); }
-#bespoke .service-row span:nth-child(2) {
+#bespoke .service-row span:nth-child(2),
+#bespoke [data-i="bespokeIntro"],
+#commissions [data-i="commissionsIntro"],
+#commissions .collection-note,
+#preservation .hero-sub,
+#preservation #use .intro,
+#preservation #objects .intro,
+#about .about-copy p:not(.about-descriptor):not(.about-slogan) {
   font-family:"Helvetica Neue","Segoe UI","Noto Sans KR",Arial,sans-serif;
   font-weight:300;
 }
@@ -188,6 +195,9 @@ main .detail .smallcaps, main .detail .collection-medium, main .detail .editoria
     letter-spacing:.11em;
     color:var(--muted);
   }
+}
+@media(max-width:999px) {
+  #about .about-copy p:not(.about-descriptor):not(.about-slogan) { font-weight:400; }
 }
 </style>
 </head>
