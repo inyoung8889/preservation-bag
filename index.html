@@ -7,7 +7,7 @@
 <meta name="description" content="仁映 — Bespoke Objects & Sensory Experiences. The Afterlife of Your Objects. An artistic project by Inyoung Kim.">
 <title>仁映 — The Afterlife of Your Objects</title>
 <link rel="stylesheet" href="site.css?v=20261230-refined">
-<script src="site.js?v=seed1" defer></script>
+<script src="site.js?v=layout7" defer></script>
 <style>
 @media (max-width:999px) { .desktop-nav { display:none !important; } }
 @media (min-width:1000px) { .site-header .menu-toggle, #navigation { display:none !important; } }
@@ -138,6 +138,17 @@ html[lang=ko] #bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
   #home [data-i="slogan"] { font-size:9px; }
   #commissions .collection-arrow { font-size:0; width:16px; height:16px; background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14L14 2M4 2H14V12' fill='none' stroke='%23222220' stroke-width='1.2'/%3E%3C/svg%3E"); }
   html[lang=en] #preservation .hero .eyebrow { font-size:min(11px,2.55vw); letter-spacing:.065em; white-space:nowrap; }
+}
+#about .about-copy .about-slogan { font-size:11px; font-style:italic; }
+#bespoke .service-row .coming-soon { color:#898880; font-style:italic; }
+@media(min-width:1000px) {
+  #home .hero-message, #home .hero-cta { translate:0 25px; }
+  #bespoke > .service-list { margin-top:25px; }
+  #preservation .hero-grid { grid-template-columns:minmax(0,1fr) minmax(230px,.62fr); gap:30px; }
+  #preservation .hero-grid > :first-child { translate:0 -25px; }
+  #preservation .hero-sub { max-width:none; }
+  #preservation .hero-sub br { display:none; }
+  #preservation .quote .quote-end { display:block; }
 }
 </style>
 </head>
