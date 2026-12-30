@@ -7,7 +7,7 @@
 <meta name="description" content="仁映 — Bespoke Objects & Sensory Experiences. The Afterlife of Your Objects. An artistic project by Inyoung Kim.">
 <title>仁映 — The Afterlife of Your Objects</title>
 <link rel="stylesheet" href="site.css?v=20261230-nav4">
-<script src="site.js?v=20261230-inyoung2" defer></script>
+<script src="site.js?v=20261230-inyoung3" defer></script>
 <style>
 @media (max-width:999px) { .desktop-nav { display:none !important; } }
 @media (min-width:1000px) { .site-header .menu-toggle, #navigation { display:none !important; } }
@@ -77,6 +77,26 @@
   #about.about-page { padding-bottom:42px; }
   #about .editorial-intro { padding-bottom:24px; }
   body:has(#about:not([hidden])) .site-footer { min-height:92px; align-items:flex-start; }
+}
+
+/* Quiet typography: keep the editorial hierarchy, soften the lists. */
+#bespoke .service-row strong,
+#commissions .collection-entry h2 {
+  font-family:"Helvetica Neue","Arial",Helvetica,sans-serif;
+  font-weight:300;
+  letter-spacing:.012em;
+  -webkit-text-stroke:.22px var(--paper);
+}
+#bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
+html[lang=ko] #bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
+#commissions .collection-entry h2 { font-size:clamp(23px,3vw,34px); line-height:1.2; letter-spacing:-.012em; }
+@media(min-width:1000px) {
+  .detail .editorial-intro h1 { font-size:clamp(50px,5.9vw,86px); letter-spacing:-.058em; }
+  html[lang=ko] .detail .editorial-intro h1 { font-size:clamp(42px,5.2vw,71px); }
+  #preservation .hero h1 { font-size:clamp(55px,6.1vw,92px); letter-spacing:-.058em; }
+  html[lang=ko] #preservation .hero h1 { font-size:clamp(47px,5.1vw,74px); }
+  #bespoke .service-row strong, html[lang=ko] #bespoke .service-row strong { font-size:clamp(25px,2.4vw,32px); }
+  #commissions .collection-entry h2 { font-size:clamp(25px,2.55vw,33px); }
 }
 </style>
 </head>
