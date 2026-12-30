@@ -125,7 +125,7 @@ html[lang=ko] #bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
 #bespoke > .request-link { display:none; }
 @media (min-width:1000px) {
   #bespoke .editorial-intro .request-link { display:none; }
-  #bespoke > .editorial-intro p { align-self:start; position:relative; top:24px; }
+  #bespoke > .editorial-intro p { align-self:start; position:relative; top:34px; }
   #about-title { position:relative; top:-24px; }
   #bespoke > .request-link { display:block; margin:28px 0 0 auto; }
   #bespoke > .commission-section { margin-top:calc(clamp(65px,10vw,140px) - 39px - 1.6em); }
@@ -140,11 +140,16 @@ html[lang=ko] #bespoke .service-row strong { font-size:clamp(23px,3.1vw,34px); }
   html[lang=en] #preservation .hero .eyebrow { font-size:min(11px,2.55vw); letter-spacing:.065em; white-space:nowrap; }
 }
 #about .about-copy .about-slogan { font-size:11px; font-style:italic; }
-#bespoke .service-row .coming-soon { color:#898880; font-style:italic; }
+#bespoke .service-row .coming-soon { color:#9E9D96; font-style:italic; }
+#info-scent p, #info-image p { color:#9E9D96; }
 @media(min-width:1000px) {
   #home .hero-message, #home .hero-cta { translate:0 25px; }
   #bespoke > .service-list { margin-top:25px; }
-  #preservation .hero-grid { grid-template-columns:minmax(0,1fr) minmax(230px,.62fr); gap:30px; }
+  #about > .editorial-intro { translate:0 20px; }
+  #preservation .hero-grid, #preservation #use .section-header {
+    grid-template-columns: minmax(0,1fr) calc(100% / 3 - clamp(15px,3vw,40px) - 1px);
+    gap:30px;
+  }
   #preservation .hero-grid > :first-child { translate:0 -25px; }
   #preservation .hero-sub { max-width:none; }
   #preservation .hero-sub br { display:none; }
