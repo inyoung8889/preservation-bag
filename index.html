@@ -35,6 +35,23 @@
   .home .hero-cta { position:absolute; top:80%; left:50%; transform:translateX(-50%); font-size:clamp(11px,.84vw,15px); letter-spacing:.10em; }
   body:has(#home:not([hidden])) .site-footer { min-height:66px; font-size:clamp(12px,.89vw,16px); }
 }
+/* Interior typography – align with the restrained home design. */
+@media (min-width:1000px) {
+  .detail .editorial-intro h1 { font-size:clamp(39px,4.8vw,71px); letter-spacing:-.045em; line-height:1.08; }
+  html[lang=ko] .detail .editorial-intro h1 { font-size:clamp(34px,4.2vw,57px); letter-spacing:-.035em; line-height:1.13; }
+  .detail .editorial-intro p { font-size:clamp(17px,1.485vw,20px); }
+  .detail .editorial-intro .about-descriptor { font-size:14px; }
+  .detail .editorial-intro .collection-reference { font-size:14px; }
+  .detail .commission-intro h2 { font-size:clamp(35px,4.35vw,63px); line-height:1.1; letter-spacing:-.04em; }
+  .detail .service-row strong { font-size:clamp(27px,3.15vw,43px); letter-spacing:-.025em; }
+  html[lang=ko] .detail .service-row strong { font-size:clamp(25px,3vw,38px); }
+  .detail .collection-entry h2 { font-size:clamp(26px,3.15vw,41px); letter-spacing:-.03em; line-height:1.15; }
+  #preservation .hero h1 { font-size:clamp(46px,5.32vw,80px); line-height:1.08; letter-spacing:-.045em; }
+  html[lang=ko] #preservation .hero h1 { font-size:clamp(38px,4.4vw,63px); line-height:1.15; letter-spacing:-.035em; }
+  #preservation .hero-sub { font-size:clamp(17px,1.485vw,20px); }
+  #preservation h2 { font-size:clamp(30px,3.2vw,44px); letter-spacing:-.035em; line-height:1.13; }
+  #preservation .closing .quote { font-size:clamp(29px,3.25vw,44px); letter-spacing:-.03em; }
+}
 </style>
 </head>
 <body>
