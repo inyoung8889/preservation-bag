@@ -35,6 +35,28 @@
   .home .hero-cta { position:absolute; top:80%; left:50%; transform:translateX(-50%); font-size:clamp(11px,.84vw,15px); letter-spacing:.10em; }
   body:has(#home:not([hidden])) .site-footer { min-height:66px; font-size:clamp(12px,.89vw,16px); }
 }
+/* Fine adjustments to subordinate type and centered home balance. */
+@media (min-width:1000px) {
+  .home .wordmark.brand-text { width:clamp(186px,13.3vw,240px); }
+  .home .descriptor { font-size:clamp(11px,.87vw,15.5px); }
+  .home .hero-message { top:63.6%; }
+  .home .hero-message h2 { font-size:clamp(23px,1.72vw,31px); }
+  .home .hero-cta { top:82%; }
+  .detail .editorial-intro p { font-size:clamp(17px,1.5vw,20px); line-height:1.55; }
+  .detail .editorial-intro .about-descriptor, .detail .editorial-intro .collection-reference { font-size:14px; }
+  .about-copy { gap:18px; }
+  #about .about-copy p:not(.about-descriptor):not(.about-slogan) { font-size:clamp(17px,1.45vw,19.5px); line-height:1.55; }
+  .detail .service-row { padding:23px 0; }
+  .detail .service-row strong { font-size:clamp(30px,3.4vw,46px); }
+  html[lang=ko] .detail .service-row strong { font-size:clamp(24px,3.25vw,41px); }
+  .detail .service-row span:nth-child(2) { font-size:15.5px; line-height:1.5; }
+  .detail .service-content p { font-size:16.5px; line-height:1.55; }
+  .collection-entry .smallcaps { font-size:13px; }
+  .collection-medium { font-size:12px; }
+  #preservation .hero-sub { font-size:clamp(17px,1.5vw,20px); line-height:1.55; }
+  #preservation section .intro { font-size:16.5px; line-height:1.55; }
+  #preservation .step p, #preservation .object p, #preservation .notice ul, #preservation .fine { font-size:16px; line-height:1.55; }
+}
 </style>
 </head>
 <body>
