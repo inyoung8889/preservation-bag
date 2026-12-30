@@ -70,7 +70,7 @@
   .home .wordmark.brand-text { width:clamp(195px,13.95vw,252px); }
   .home .descriptor { font-size:clamp(11.5px,.91vw,16px); }
   .home .hero-message { top:65%; }
-  .home .hero-message h2 { font-size:clamp(21.6px,1.602vw,28.8px); }
+  .home .hero-message h2 { font-size:clamp(20.52px,1.5219vw,27.36px); font-weight:300; }
   .home .hero-message p { font-size:clamp(13px,1.02vw,18.5px); }
   .home .hero-cta { top:83.4%; font-size:clamp(10px,.67vw,12px); letter-spacing:.08em; padding:3px 0; }
   main:has(#about:not([hidden])), #about.about-page { min-height:calc(100svh - 174px); }
@@ -181,6 +181,14 @@ main .detail .smallcaps, main .detail .collection-medium, main .detail .editoria
   color:#9E9D96; border-color:#deddd6; cursor:default;
 }
 #experience-options input:disabled { cursor:default; }
+@media(min-width:1000px) {
+  #preservation .hero .period small {
+    font-size:var(--label-size);
+    text-transform:uppercase;
+    letter-spacing:.11em;
+    color:var(--muted);
+  }
+}
 </style>
 </head>
 <body>
