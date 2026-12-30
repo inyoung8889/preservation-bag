@@ -166,14 +166,20 @@ main .detail .editorial-intro > p, #preservation .hero-sub, #preservation sectio
 #about .about-copy p:not(.about-descriptor):not(.about-slogan) {
   font-size:var(--intro-size); line-height:1.65;
 }
-#bespoke .service-content p, #bespoke .service-row span:nth-child(2),
+#bespoke .service-content p,
 #preservation .step p, #preservation .object p, #preservation .notice ul,
 main .archive-card p:not(.smallcaps) { font-size:var(--detail-size); line-height:1.6; }
 main .detail .subtle, main .detail .form-note, #preservation .period small,
 #preservation .fine, #preservation .guide-foot { font-size:var(--note-size); line-height:1.6; }
 main .detail .smallcaps, main .detail .collection-medium, main .detail .editorial-intro .collection-reference,
 #preservation .num, #preservation .hero .eyebrow { font-size:var(--label-size); }
-#bespoke .service-row span:nth-child(2),
+#bespoke .service-row span:nth-child(2) {
+  font-family:inherit;
+  font-size:var(--label-size);
+  font-weight:400;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+}
 #bespoke [data-i="bespokeIntro"],
 #commissions [data-i="commissionsIntro"],
 #commissions .collection-note,
